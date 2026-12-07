@@ -1726,6 +1726,7 @@ endpoints:
           - nvidia/Llama-3.1-Nemotron-70B-Instruct-HF
           - openai/gpt-oss-120b
           - openai/gpt-oss-20b
+          - ornith-ai/Ornith-1.5-35B-A3B-GGUF
           - ornith-ai/Ornith-1.5-9B-GGUF
           - prism-ml/Ternary-Bonsai-2-27B-gguf
           - xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
@@ -1923,18 +1924,28 @@ endpoints:
           - Steelskull/L3.3-Electra-R1-70b
           - Steelskull/L3.3-MS-Nevoria-70b
           - Steelskull/L3.3-Nevoria-R1-70b
+          - TEE/deepseek-v3.2
           - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1017-uncensored
+          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
+          - TEE/glm-5.1
+          - TEE/glm-5.1-thinking
+          - TEE/glm-5.2
+          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
+          - TEE/kimi-k2.6
+          - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/llama3-3-70b
+          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
           - abacusai/Dracarys-72B-Instruct
@@ -1992,6 +2003,7 @@ endpoints:
           - arnict/sillying-beta
           - arnict/sillying-beta:thinking
           - astorias/kimi-k3.1-pro-uncensored
+          - astorias/kimi-k3.1-pro-uncensored:non-zdr
           - auto-model
           - auto-model-basic
           - auto-model-premium
@@ -2393,6 +2405,7 @@ endpoints:
           - sakana/fugu-ultra
           - sakana/fugu-ultra-v1.1
           - sarvam-105b
+          - scaledown/toolcall
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
           - sicariussicariistuff/assistant-pepe-32b
@@ -2407,7 +2420,6 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - tencent/hy4-preview
           - thedrummer/artemis-31b-v1.2
           - thinkingmachines/Inkling-Small
           - thinkingmachines/Inkling-Small:thinking
@@ -2599,7 +2611,6 @@ endpoints:
         default:
           - openrouter/auto
           - '---FREE---'
-          - baidu/ernie-5.5-flash-preview:free
           - google/gemma-4-26b-a4b-it:free
           - google/gemma-4-31b-it:free
           - liquid/lfm-3-1.7b:free
@@ -3055,6 +3066,7 @@ endpoints:
           - ~z-ai/glm-flash-latest:tee
           - ~z-ai/glm-latest
           - '---OTHERS---'
+          - baidu/ernie-5.5-flash-preview
           - baidu/ernie-light-dt-1.0-intl
           - bytedance/ui-tars-1.5-7b
           - cognitivecomputations/dolphin-mistral-24b-venice-edition
