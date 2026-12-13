@@ -1849,7 +1849,6 @@ endpoints:
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
           - TEE/deepseek-v4.1-flash-1017-uncensored
-          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
