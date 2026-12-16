@@ -1906,6 +1906,7 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1017-uncensored
           - TEE/deepseek-v4.1-flash-1214
           - TEE/deepseek-v4.1-flash-1214:thinking
           - TEE/ergo-1.0
@@ -2591,7 +2592,6 @@ endpoints:
           - google/gemma-4-26b-a4b-it:free
           - google/gemma-4-31b-it:free
           - liquid/lfm-3-1.7b:free
-          - meta/muse-ember-1.1:free
           - nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
@@ -2733,6 +2733,7 @@ endpoints:
           - google/gemma-4-31b-it:tee
           - google/lyria-3-clip-preview
           - google/lyria-3-pro-preview
+          - google/lyria-4
           - '---INCLUSIONAI---'
           - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.1-flash
@@ -2741,6 +2742,7 @@ endpoints:
           - inclusionai/lingsante-3.1-air-vl
           - '---META---'
           - meta/muse-ember
+          - meta/muse-ember-1.1
           - meta/muse-glimmer-30b
           - meta/muse-glimmer-30b:batch
           - meta/muse-spark-1.1
@@ -2952,6 +2954,7 @@ endpoints:
           - qwen/qwen3.8-27b:batch
           - qwen/qwen3.8-27b:tee
           - qwen/qwen3.8-flash
+          - qwen/qwen3.8-flash-next
           - qwen/qwen3.8-max-0902
           - qwen/qwen3.8-max-0902:batch
           - qwen/qwen3.8-max-prime
@@ -3060,6 +3063,7 @@ endpoints:
           - ibm-granite/granite-4.2-8b
           - inference-net/schematron-v2-small
           - inference-net/schematron-v2-turbo
+          - juice/juice-1
           - kt/midm-k-3.0-pro
           - liquid/lfm-2.5-24b-a2b
           - liquid/lfm-3-1.7b
