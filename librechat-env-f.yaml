@@ -1848,7 +1848,6 @@ endpoints:
         default:
           - Doctor-Shotgun/MS3.2-24B-Magnum-Diamond
           - EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.1
-          - EVA-UNIT-01/EVA-Qwen2.5-32B-v0.2
           - EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2
           - GLM-4.6-Derestricted-v5
           - Gemma-4-26B-A4B-MeroMero
@@ -1880,10 +1879,6 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
-          - TEE/deepseek-v4.1-flash-1214
-          - TEE/deepseek-v4.1-flash-1214-uncensored
-          - TEE/deepseek-v4.1-flash-1214:thinking
-          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
@@ -1896,10 +1891,8 @@ endpoints:
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
-          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -1913,7 +1906,6 @@ endpoints:
           - aion-labs/aion-3.5-mini
           - aion-labs/aion-rp-llama-3.1-8b
           - aisingapore/gemma-sea-lion-v4-27b-it
-          - aisingapore/qwen-sea-lion-v4-32b-it
           - aleph-alpha/kolibri-1
           - alibaba/qwen-audio-3.1-understanding
           - alibaba/qwen-flash
@@ -1944,6 +1936,7 @@ endpoints:
           - anthropic/claude-opus-4.8:thinking
           - anthropic/claude-opus-5
           - anthropic/claude-opus-5.5
+          - anthropic/claude-opus-5.6
           - anthropic/claude-opus-latest
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.5:thinking
@@ -1952,8 +1945,11 @@ endpoints:
           - anthropic/claude-sonnet-5
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:thinking
+          - anthropic/claude-sonnet-5.6
           - anthropic/claude-sonnet-5:thinking
           - anthropic/claude-sonnet-latest
+          - arnict/deepseek-v4.1-flash-1214-uncensored
+          - arnict/deepseek-v4.1-flash-1214-uncensored:thinking
           - astorias/kimi-k3.1-pro-uncensored
           - auto-model
           - auto-model-basic
@@ -1970,6 +1966,8 @@ endpoints:
           - claw-medium
           - cohere/command-r-plus-08-2024
           - command-a-reasoning-08-2025
+          - coralbricks/deepseek-v4.1-flash-abliterated
+          - creekside/qwen4-35b-a3b-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored
           - dealignai/deepseek-v4.1-flash-1214-uncensored:thinking
           - dealignai/qwen4-35b-a3b-abliterated
@@ -2081,7 +2079,6 @@ endpoints:
           - huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated
           - huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated
           - huihui-ai/Llama-3.3-70B-Instruct-abliterated
-          - huihui-ai/Qwen2.5-32B-Instruct-abliterated
           - hyperresearch/ousia-1
           - ibm-granite/granite-4.2-8b
           - inception/mercury-2.5-preview
@@ -2099,7 +2096,6 @@ endpoints:
           - inflatebot/MN-12B-Mag-Mell-R1
           - jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf
           - lightonai/LightOnOCR-2-1B
-          - liquid/lfm-2.5-2.6b
           - liquid/lfm-2.5-24b-a2b
           - longcat-2.0
           - longcat-2.0:thinking
@@ -2264,7 +2260,6 @@ endpoints:
           - perceptron/perceptron-mk1
           - perceptron/perceptron-mk1.5
           - perplexity/hydra-1-flash
-          - phi-4-mini-instruct
           - phi-4-multimodal-instruct
           - pokee-isaac
           - prime-intellect/intellect-4
@@ -2323,7 +2318,6 @@ endpoints:
           - qwen/qwen3.8-27b-kimiko
           - qwen/qwen3.8-27b-kiwen
           - qwen/qwen3.8-27b-queen
-          - qwen/qwen3.8-27b-swift
           - qwen/qwen3.8-27b-synthia
           - qwen/qwen3.8-27b-uncensored
           - qwen/qwen3.8-27b-uncensored:thinking
@@ -2354,8 +2348,6 @@ endpoints:
           - scaledown/toolcall
           - shisa-ai/shisa-v2-llama3.3-70b
           - shisa-ai/shisa-v2.1-llama3.3-70b
-          - sicariussicariistuff/assistant-pepe-32b
-          - soob3123/Veiled-Calla-12B
           - stepfun/step-3.7-flash:thinking
           - stepfun/step-5
           - stepfun/step-5-preview
@@ -2364,7 +2356,6 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - thedrummer/artemis-31b-v1.2
           - thinkingmachines/Inkling-Small
           - thinkingmachines/Inkling-Small:thinking
           - thinkingmachines/inkling
@@ -2554,9 +2545,9 @@ endpoints:
           - nvidia/nemotron-3-ultra-550b-a55b:free
           - nvidia/nemotron-3.5-lightning:free
           - nvidia/nemotron-3.5-super-vl:free
+          - particle-ai/particle-1:free
           - prime-intellect/intellect-4:free
           - recursive/flint-v1.1:free
-          - scaledown/toolcall-fast:free
           - scaledown/toolcall:free
           - z-ai/glm-5.3:free
           - ~recursive/flint-latest:free
@@ -2604,6 +2595,7 @@ endpoints:
           - anthropic/claude-opus-5.5
           - anthropic/claude-opus-5.5:batch
           - anthropic/claude-opus-5.6
+          - anthropic/claude-opus-5.6:batch
           - anthropic/claude-opus-5:batch
           - anthropic/claude-sonnet-4.5
           - anthropic/claude-sonnet-4.6
@@ -2612,6 +2604,7 @@ endpoints:
           - anthropic/claude-sonnet-5.5
           - anthropic/claude-sonnet-5.5:batch
           - anthropic/claude-sonnet-5.6
+          - anthropic/claude-sonnet-5.6:batch
           - anthropic/claude-sonnet-5:batch
           - '---BYTEDANCE-SEED---'
           - bytedance-seed/seed-2-1-turbo
@@ -2686,6 +2679,7 @@ endpoints:
           - google/gemini-nano-banana-2.1
           - google/gemini-nano-banana-2.1:batch
           - google/gemini-nano-banana-3
+          - google/gemini-nano-banana-3:batch
           - google/gemini-omni-1.1-flash
           - google/gemini-omni-1.2-flash
           - google/gemma-2-27b-it
@@ -2700,7 +2694,6 @@ endpoints:
           - google/lyria-3-pro-preview
           - google/lyria-4
           - '---INCLUSIONAI---'
-          - inclusionai/ling-3.0-flash
           - inclusionai/ling-3.1-flash
           - inclusionai/ling-3.2-air
           - inclusionai/ling-3.2-flash
@@ -2768,7 +2761,6 @@ endpoints:
           - morph/morph-v3-large
           - morph/morph-v3-large:batch
           - '---NVIDIA---'
-          - nvidia/nemotron-3-nano-30b-a3b
           - nvidia/nemotron-3-super-120b-a12b
           - nvidia/nemotron-3-ultra-550b-a55b
           - nvidia/nemotron-3.5-lightning
@@ -3043,7 +3035,6 @@ endpoints:
           - microsoft/phi-4
           - motif-technologies/motif-3
           - nex-agi/nex-ic
-          - nousresearch/hermes-4-405b
           - particle-ai/particle-1
           - perceptron/perceptron-mk1
           - perceptron/perceptron-mk1.5
