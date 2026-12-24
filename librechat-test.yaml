@@ -1725,7 +1725,6 @@ endpoints:
           - TinyLlama/TinyLlama-1.1B-Chat-v1.0
           - deepseek-ai/DeepSeek-R1
           - deepseek-ai/DeepSeek-R1-0528
-          - deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
           - deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
           - deepseek-ai/DeepSeek-V3
           - deepseek-ai/DeepSeek-V3-0324
@@ -1942,26 +1941,36 @@ endpoints:
           - Sao10K/L3.3-70B-Euryale-v2.3
           - Steelskull/L3.3-Nevoria-R1-70b
           - TEE/deepseek-v4.1-flash
+          - TEE/deepseek-v4.1-flash-1214
+          - TEE/deepseek-v4.1-flash-1214-uncensored
+          - TEE/deepseek-v4.1-flash-1214:thinking
+          - TEE/ergo-1.0
           - TEE/gemma-4-26b-a4b-uncensored
           - TEE/gemma-4-31b-it
           - TEE/gemma4-31b
           - TEE/gemma4-31b:thinking
+          - TEE/glm-5.2
+          - TEE/glm-5.2:thinking
           - TEE/glm-5.3
           - TEE/glm-5.3-flash
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
+          - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
+          - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
+          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
           - abliteration-ai/abliterated-model-large-flash
           - abliteration-ai/abliterated-model-large-flash-v2
           - abliteration-ai/abliterated-model-large-v2
+          - abliteration-ai/arlen-1
           - aion-labs/aion-2.0
           - aion-labs/aion-3.0
           - aion-labs/aion-3.0-mini
@@ -2147,7 +2156,6 @@ endpoints:
           - inception/mercury-2.5-preview
           - inception/mercury-3
           - inclusionai/ling-3.0-flash
-          - inclusionai/ling-3.0-flash-sante
           - inclusionai/ling-3.0-flash-vl
           - inclusionai/ling-3.0-flash:thinking
           - inclusionai/ling-3.1-flash
@@ -2305,6 +2313,7 @@ endpoints:
           - orca/orcacyber-flash-1214
           - orca/orcacyber-glm-5.3
           - orca/orcacyber-glm-5.3-flash
+          - orca/orcacyber-glm-5.4
           - orca/orcacyber-hy4
           - orca/orcacyber-hy4-flash
           - orca/orcacyber-inkling-2-mini
@@ -2990,12 +2999,17 @@ endpoints:
           - sakana/fugu-ultra
           - sakana/fugu-ultra-v2
           - sakana/sakana-namazu
+          - '---SCALEDOWN---'
+          - scaledown/extract
+          - scaledown/summarize
+          - scaledown/toolcall-fast
           - '---TENCENT---'
           - tencent/hy-mt2-1.8b
           - tencent/hy-mt2-30b-a3b
           - tencent/hy-mt2-7b
           - tencent/hy4
           - tencent/hy4-flash
+          - tencent/hy4.1-flash
           - '---THEDRUMMER---'
           - thedrummer/cydonia-24b-v4.1
           - thedrummer/skyfall-36b-v2
@@ -3112,8 +3126,6 @@ endpoints:
           - relace/relace-search
           - ricursiveai/ripple-65b-preview
           - sao10k/l3-lunaris-8b
-          - scaledown/extract
-          - scaledown/summarize
           - stepfun/step-3.7-flash
           - stepfun/step-5
           - subquadratic/subq-savant-1.5
