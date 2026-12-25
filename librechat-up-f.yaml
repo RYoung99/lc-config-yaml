@@ -1889,14 +1889,12 @@ endpoints:
           - TEE/glm-5.3-uncensored
           - TEE/gpt-oss-120b
           - TEE/inkling-2-small
-          - TEE/kimi-k3
           - TEE/kimi-k3.1-pro
           - TEE/kimi-k3.1-pro-uncensored
           - TEE/llama3-3-70b
           - TEE/qwen3.6-27b
           - TEE/qwen3.6-35b-a3b
           - TEE/qwen3.8-27b
-          - TEE/qwen3.8-27b-uncensored-fp8
           - TEE/qwen4-35b-a3b-uncensored
           - abliteration-ai/abliterated-model
           - abliteration-ai/abliterated-model-large
@@ -2361,12 +2359,12 @@ endpoints:
           - tencent/hy3
           - tencent/hy4
           - tencent/hy4-flash
-          - thinkingmachines/Inkling-Small
-          - thinkingmachines/Inkling-Small:thinking
+          - tencent/hy4.1-flash
           - thinkingmachines/inkling
           - thinkingmachines/inkling-2-mini
           - thinkingmachines/inkling-2-small
           - thinkingmachines/inkling:thinking
+          - uncensoredlabs/mistral-5-nano-abliterated
           - universal-summarizer
           - unsloth/gemma-3-12b-it
           - unsloth/gemma-3-27b-it
@@ -2427,6 +2425,7 @@ endpoints:
           - z-ai/glm-5.3-uncensored
           - z-ai/glm-5.3:thinking
           - z-ai/glm-5.4
+          - z-ai/glm-5.4-abliterated
           - z-ai/glm-5.4:thinking
           - z-ai/glm-5:thinking
           - z-ai/glm-5v-turbo
@@ -2953,7 +2952,6 @@ endpoints:
           - thinkingmachines/inkling-2-mini:tee
           - thinkingmachines/inkling-2-small
           - thinkingmachines/inkling-2-small:tee
-          - thinkingmachines/inkling-small
           - thinkingmachines/inkling-small:batch
           - '---UPSTAGE---'
           - upstage/solar-mini-4-5
